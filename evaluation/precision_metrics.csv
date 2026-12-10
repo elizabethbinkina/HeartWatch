@@ -1,0 +1,6 @@
+Query,Precision@5,Precision@10
+electrocardiogram monitoring,0.8,0.8
+heart rate variability and sleep,0.8,0.6
+machine learning arrhythmia detection,0.8,0.9
+remote cardiac monitoring devices,0.8,0.8
+wearable ECG monitoring for atrial fibrillation,0.4,0.3
